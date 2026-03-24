@@ -15,9 +15,9 @@ public class Bai2 {
             if (conn != null) {
                 try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
-                    pstmt.setDouble(1, temperature); // Đảm bảo số thực truyền xuống chuẩn xác
-                    pstmt.setInt(2, heartRate);      // Truyền số nguyên
-                    pstmt.setString(3, patientId);   // ID bệnh nhân
+                    pstmt.setDouble(1, temperature);
+                    pstmt.setInt(2, heartRate);
+                    pstmt.setString(3, patientId);
 
                     int rowsAffected = pstmt.executeUpdate();
 

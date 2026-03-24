@@ -56,7 +56,6 @@ class Bai4 {
             danhSachKetQua.add(new TestResult("Chi_so_mau_BN_" + i + ": OK"));
         }
 
-
         bai4.insertResultsOptimized(danhSachKetQua);
     }
 }
